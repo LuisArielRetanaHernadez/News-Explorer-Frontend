@@ -27,6 +27,7 @@
     gap: 16px; */
     display: grid;
     grid-template-columns: repeat(3, minmax(300px, 400px));
+    place-content: center;
     gap: 16px;
 }
 
