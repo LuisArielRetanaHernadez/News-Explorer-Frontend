@@ -15,7 +15,8 @@
 }
 
 .about__content-image {
-    width: 464px;
+    width: 100%;
+    max-width: 464px;
     height: 464px;
     margin-top: 80px;
     margin-bottom: 80px;
