@@ -75,7 +75,7 @@ const NewCardList = () => {
 
             {status.status === 'clave invalid' && <InvalidText />}
 
-            {(status.status === 'empty' && cards[0] === null) && <NotFound />}
+            {(status.status === 'empty' && cards.length <= 0) && <NotFound />}
 
             {(status.status === 'error') && <ErrorFound />}
 
