@@ -2,6 +2,10 @@
 
 Aplicación web para buscar noticias recientes por tema y consultar los resultados en una interfaz adaptable a distintos tamaños de pantalla.
 
+## Demostración
+
+- [Aplicación desplegada en Netlify](https://clever-mousse-643fcb.netlify.app/)
+
 ## Funcionalidades
 
 - Búsqueda de noticias publicadas durante los últimos siete días.
@@ -64,3 +68,12 @@ Antes de enviar cambios, ejecuta:
 npm run lint
 npm run build
 ```
+
+## API en producion
+
+La API NewsAPI no funciona en producion ya que 
+el plan utilizado de la API solo funciona en local.
+
+No he implentado una configuracion con Proxy. 
+No lo hizo porque solo en el requerimiento 
+decia actulizar el READM.md
